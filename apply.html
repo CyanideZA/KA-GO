@@ -1,0 +1,1048 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apply for a Bike | KA-GO Fleet Solutions</title>
+    <meta name="description" content="Apply for a rent-to-own delivery bike with KA-GO Fleet Solutions. No credit required. Quick approval process for delivery drivers in Gauteng.">
+    <meta name="theme-color" content="#FF6A00">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --accent: #FF6A00;
+            --accent-dark: #e45f00;
+            --accent-light: #FFF3EB;
+            --dark: #0B0B0D;
+            --dark-light: #1A1A1D;
+            --muted: #6B6B6B;
+            --muted-light: #9E9E9E;
+            --bg: #FFFFFF;
+            --card-bg: #FFFFFF;
+            --card-border: rgba(0,0,0,0.05);
+            --radius: 16px;
+            --radius-sm: 10px;
+            --shadow: 0 4px 20px rgba(0,0,0,0.06);
+            --shadow-lg: 0 8px 30px rgba(0,0,0,0.08);
+            --shadow-xl: 0 16px 40px rgba(11,11,13,0.1);
+            --gradient: linear-gradient(135deg, #FF6A00 0%, #FF8C42 100%);
+            font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            margin: 0;
+            background: var(--bg);
+            color: var(--dark);
+            -webkit-font-smoothing: antialiased;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header */
+        header {
+            background: #fff;
+            border-bottom: 1px solid rgba(0,0,0,0.05);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.03);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            backdrop-filter: blur(10px);
+        }
+
+        .header-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 16px 0;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .logo {
+            width: 54px;
+            height: 54px;
+            border-radius: 50%;
+            background: #fff;
+            box-shadow: var(--shadow);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: transform 0.3s ease;
+        }
+
+        .logo:hover {
+            transform: scale(1.05);
+        }
+
+        .logo img {
+            width: 60px;
+            height: 60px;
+            object-fit: contain;
+        }
+
+        header h1 {
+            font-size: 18px;
+            font-weight: 800;
+            margin: 0;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 24px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--dark);
+            font-weight: 600;
+            transition: color 0.2s ease;
+            font-size: 15px;
+            position: relative;
+        }
+
+        nav a:after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -4px;
+            left: 0;
+            background-color: var(--accent);
+            transition: width 0.3s ease;
+        }
+
+        nav a:hover:after {
+            width: 100%;
+        }
+
+        nav a:hover {
+            color: var(--accent);
+        }
+
+        /* Hero Section */
+        .apply-hero {
+            background: linear-gradient(135deg, rgba(255,106,0,0.05) 0%, rgba(255,255,255,0.9) 100%);
+            padding: 100px 0 60px;
+            text-align: center;
+            border-radius: 0 0 var(--radius) var(--radius);
+        }
+
+        .apply-hero h2 {
+            font-size: 48px;
+            font-weight: 800;
+            margin-bottom: 20px;
+            color: var(--dark);
+            background: linear-gradient(135deg, #0B0B0D 0%, #333 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .apply-hero p {
+            font-size: 18px;
+            color: var(--muted);
+            max-width: 700px;
+            margin: 0 auto;
+            line-height: 1.6;
+        }
+
+        /* Application Steps */
+        .application-steps {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin: 60px 0;
+            flex-wrap: wrap;
+        }
+
+        .step {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            max-width: 200px;
+        }
+
+        .step-number {
+            width: 60px;
+            height: 60px;
+            background: var(--gradient);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            font-weight: 800;
+            margin-bottom: 16px;
+            box-shadow: 0 4px 12px rgba(255,106,0,0.3);
+        }
+
+        .step h3 {
+            font-size: 18px;
+            margin-bottom: 8px;
+            color: var(--dark);
+        }
+
+        .step p {
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        /* Form Section */
+        .form-section {
+            padding: 60px 0;
+        }
+
+        .form-container {
+            display: grid;
+            grid-template-columns: 1fr 400px;
+            gap: 50px;
+            align-items: start;
+        }
+
+        @media (max-width: 900px) {
+            .form-container {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .form-card {
+            background: #fff;
+            padding: 40px;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow-lg);
+            border: 1px solid var(--card-border);
+        }
+
+        .form-card h3 {
+            font-size: 28px;
+            margin-bottom: 10px;
+            color: var(--dark);
+        }
+
+        .form-card p {
+            color: var(--muted);
+            margin-bottom: 30px;
+        }
+
+        .form-group {
+            margin-bottom: 24px;
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        @media (max-width: 600px) {
+            .form-row {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: var(--dark);
+        }
+
+        .form-group .required {
+            color: var(--accent);
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 14px 16px;
+            border-radius: var(--radius-sm);
+            border: 1px solid rgba(0,0,0,0.1);
+            font-size: 16px;
+            transition: border 0.3s ease, box-shadow 0.3s ease;
+            font-family: 'Inter', sans-serif;
+        }
+
+        input:focus, select:focus, textarea:focus {
+            outline: none;
+            border-color: var(--accent);
+            box-shadow: 0 0 0 3px rgba(255,106,0,0.1);
+        }
+
+        .checkbox-group {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+        }
+
+        .checkbox-group input {
+            width: auto;
+            margin-top: 4px;
+        }
+
+        .checkbox-group label {
+            font-weight: normal;
+            margin-bottom: 0;
+        }
+
+        .checkbox-group a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+
+        .checkbox-group a:hover {
+            text-decoration: underline;
+        }
+
+        .submit-btn {
+            background: var(--gradient);
+            color: white;
+            border: none;
+            padding: 16px 28px;
+            border-radius: var(--radius);
+            font-size: 16px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 16px rgba(255,106,0,0.25);
+            width: 100%;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .submit-btn:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+            transition: 0.5s;
+        }
+
+        .submit-btn:hover:before {
+            left: 100%;
+        }
+
+        .submit-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(255,106,0,0.35);
+        }
+
+        .submit-btn:disabled {
+            background: var(--muted-light);
+            cursor: not-allowed;
+            transform: none;
+            box-shadow: none;
+        }
+
+        .submit-btn:disabled:hover:before {
+            left: -100%;
+        }
+
+        /* Sidebar */
+        .sidebar {
+            background: #fff;
+            padding: 30px;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow-lg);
+            border: 1px solid var(--card-border);
+            position: sticky;
+            top: 100px;
+        }
+
+        .sidebar h4 {
+            font-size: 20px;
+            margin-bottom: 20px;
+            color: var(--dark);
+            border-bottom: 2px solid var(--accent-light);
+            padding-bottom: 10px;
+        }
+
+        .package-option {
+            background: var(--accent-light);
+            padding: 20px;
+            border-radius: var(--radius);
+            margin-bottom: 20px;
+            border-left: 4px solid var(--accent);
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .package-option:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow);
+        }
+
+        .package-option.selected {
+            background: var(--accent);
+            color: white;
+        }
+
+        .package-option.selected h5,
+        .package-option.selected .package-price,
+        .package-option.selected .package-features li {
+            color: white;
+        }
+
+        .package-option h5 {
+            font-size: 18px;
+            margin-bottom: 8px;
+            color: var(--dark);
+        }
+
+        .package-price {
+            font-size: 22px;
+            font-weight: 800;
+            color: var(--accent);
+            margin-bottom: 12px;
+        }
+
+        .package-features {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .package-features li {
+            color: var(--muted);
+            margin-bottom: 6px;
+            padding-left: 18px;
+            position: relative;
+            font-size: 14px;
+        }
+
+        .package-features li:before {
+            content: "✓";
+            color: var(--accent);
+            font-weight: bold;
+            position: absolute;
+            left: 0;
+        }
+
+        .selected .package-features li:before {
+            color: white;
+        }
+
+        /* Success Modal */
+        .modal-overlay {
+            position: fixed;
+            inset: 0;
+            background: rgba(11,11,13,0.8);
+            display: none;
+            align-items: center;
+            justify-content: center;
+            padding: 30px;
+            z-index: 999;
+            backdrop-filter: blur(5px);
+        }
+
+        .modal-overlay.active {
+            display: flex;
+        }
+
+        .modal {
+            background: #fff;
+            width: 100%;
+            max-width: 500px;
+            padding: 40px;
+            border-radius: var(--radius);
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            position: relative;
+            animation: modalAppear 0.3s ease;
+            text-align: center;
+        }
+
+        @keyframes modalAppear {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .modal-icon {
+            width: 80px;
+            height: 80px;
+            background: var(--accent-light);
+            color: var(--accent);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 36px;
+            margin: 0 auto 20px;
+        }
+
+        .modal h3 {
+            font-size: 24px;
+            margin-bottom: 10px;
+            color: var(--dark);
+        }
+
+        .modal p {
+            color: var(--muted);
+            margin-bottom: 30px;
+        }
+
+        .modal-buttons {
+            display: flex;
+            gap: 12px;
+        }
+
+        .modal-btn {
+            flex: 1;
+            padding: 12px 20px;
+            border-radius: var(--radius);
+            font-weight: 600;
+            text-decoration: none;
+            text-align: center;
+            transition: all 0.2s ease;
+        }
+
+        .modal-btn-primary {
+            background: var(--gradient);
+            color: white;
+            box-shadow: 0 4px 12px rgba(255,106,0,0.25);
+        }
+
+        .modal-btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 16px rgba(255,106,0,0.35);
+        }
+
+        .modal-btn-secondary {
+            background: transparent;
+            color: var(--accent);
+            border: 1px solid var(--accent);
+        }
+
+        .modal-btn-secondary:hover {
+            background: var(--accent-light);
+        }
+
+        /* Footer */
+        footer {
+            background: #0B0B0D;
+            padding: 80px 0 40px;
+            color: #fff;
+            margin-top: 100px;
+        }
+
+        .footer-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 40px;
+            align-items: flex-start;
+            justify-content: space-between;
+        }
+
+        footer h3 {
+            color: #fff;
+            margin-bottom: 16px;
+        }
+
+        footer p, footer a {
+            color: rgba(255,255,255,0.7);
+            text-decoration: none;
+            transition: color 0.2s ease;
+        }
+
+        footer a:hover {
+            color: var(--accent);
+        }
+
+        .footer-links {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 16px;
+            margin-top: 20px;
+        }
+
+        .social-links a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 50%;
+            transition: all 0.3s ease;
+        }
+
+        .social-links a:hover {
+            background: var(--accent);
+            transform: translateY(-3px);
+        }
+
+        .footer-bottom {
+            text-align: center;
+            margin-top: 60px;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            color: rgba(255,255,255,0.5);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .header-inner {
+                flex-direction: column;
+                gap: 16px;
+            }
+
+            nav ul {
+                gap: 16px;
+            }
+
+            .apply-hero {
+                padding: 80px 0 40px;
+            }
+
+            .apply-hero h2 {
+                font-size: 36px;
+            }
+
+            .application-steps {
+                margin: 40px 0;
+            }
+
+            .form-card {
+                padding: 30px 24px;
+            }
+
+            .sidebar {
+                padding: 24px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .apply-hero h2 {
+                font-size: 32px;
+            }
+
+            .form-card {
+                padding: 24px 20px;
+            }
+
+            .modal {
+                padding: 30px 24px;
+            }
+
+            .modal-buttons {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="page-wrapper">
+    <header>
+        <div class="container header-inner">
+            <div class="brand">
+                <div class="logo">
+                    <img src="Images/KAGO-Logo.png" alt="KAGO Logo" class="logo static-logo">
+                </div>
+                <div>
+                    <h1>KA-GO Fleet Solutions</h1>
+                    <div style="color:var(--muted);font-size:13px">Rent-to-own bikes for Gauteng delivery drivers</div>
+                </div>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="shop.html">Shop</a></li>
+                    <li><a href="apply.html">Apply</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="apply-hero">
+        <div class="container">
+            <h2>Apply for Your Delivery Bike</h2>
+            <p>Get on the road in 24-48 hours with our quick approval process. No credit checks required.</p>
+
+            <div class="application-steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3>Fill Application</h3>
+                    <p>Complete our simple online form with your details</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3>Get Approved</h3>
+                    <p>Receive approval within 24-48 hours</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3>Start Riding</h3>
+                    <p>Pick up your bike and begin earning</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <main class="container">
+        <section class="form-section">
+            <div class="form-container">
+                <div class="form-card">
+                    <h3>Application Form</h3>
+                    <p>Please fill in your details accurately to speed up the approval process.</p>
+
+                    <form id="application-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="firstName">First Name <span class="required">*</span></label>
+                                <input type="text" id="firstName" name="firstName" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="lastName">Last Name <span class="required">*</span></label>
+                                <input type="text" id="lastName" name="lastName" required>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="phone">Phone Number <span class="required">*</span></label>
+                                <input type="tel" id="phone" name="phone" placeholder="+27 79 368 1305" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <input type="email" id="email" name="email" placeholder="your@email.com">
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="idNumber">ID Number <span class="required">*</span></label>
+                            <input type="text" id="idNumber" name="idNumber" required>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="suburb">Suburb <span class="required">*</span></label>
+                                <input type="text" id="suburb" name="suburb" placeholder="e.g. Soweto, Sandton" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="city">City <span class="required">*</span></label>
+                                <select id="city" name="city" required>
+                                    <option value="">Select City</option>
+                                    <option value="Johannesburg">Johannesburg</option>
+                                    <option value="Pretoria">Pretoria</option>
+                                    <option value="Ekurhuleni">Ekurhuleni</option>
+                                    <option value="Other">Other</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="deliveryExperience">Delivery Experience <span class="required">*</span></label>
+                            <select id="deliveryExperience" name="deliveryExperience" required>
+                                <option value="">Select Experience Level</option>
+                                <option value="none">No experience</option>
+                                <option value="0-6">0-6 months</option>
+                                <option value="6-12">6-12 months</option>
+                                <option value="1-2">1-2 years</option>
+                                <option value="2+">2+ years</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="currentEmployment">Current Employment Status <span class="required">*</span></label>
+                            <select id="currentEmployment" name="currentEmployment" required>
+                                <option value="">Select Status</option>
+                                <option value="unemployed">Unemployed</option>
+                                <option value="part-time">Part-time employed</option>
+                                <option value="full-time">Full-time employed</option>
+                                <option value="student">Student</option>
+                                <option value="self-employed">Self-employed</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="monthlyIncome">Estimated Monthly Income (ZAR) <span class="required">*</span></label>
+                            <select id="monthlyIncome" name="monthlyIncome" required>
+                                <option value="">Select Income Range</option>
+                                <option value="0-5000">R0 - R5,000</option>
+                                <option value="5000-10000">R5,000 - R10,000</option>
+                                <option value="10000-15000">R10,000 - R15,000</option>
+                                <option value="15000+">R15,000+</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="additionalInfo">Additional Information</label>
+                            <textarea id="additionalInfo" name="additionalInfo" rows="4" placeholder="Tell us about your situation, any previous delivery experience, or specific needs..."></textarea>
+                        </div>
+
+                        <div class="form-group">
+                            <div class="checkbox-group">
+                                <input type="checkbox" id="terms" name="terms" required>
+                                <label for="terms">I agree to the <a href="#">Terms & Conditions</a> and <a href="#">Privacy Policy</a> <span class="required">*</span></label>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <div class="checkbox-group">
+                                <input type="checkbox" id="communication" name="communication">
+                                <label for="communication">I agree to receive communication from KA-GO regarding my application and services</label>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="submit-btn" id="submit-btn">
+                            <span id="button-text">Submit Application</span>
+                        </button>
+                    </form>
+                </div>
+
+                <div class="sidebar">
+                    <h4>Select Your Package</h4>
+
+                    <div class="package-option" data-package="starter">
+                        <h5>Starter — 125cc</h5>
+                        <div class="package-price">R650/week</div>
+                        <ul class="package-features">
+                            <li>Reliable 125cc bike</li>
+                            <li>Basic maintenance</li>
+                            <li>24/7 WhatsApp support</li>
+                            <li>Ownership in 24 months</li>
+                        </ul>
+                    </div>
+
+                    <div class="package-option selected" data-package="pro">
+                        <h5>Pro — 150cc</h5>
+                        <div class="package-price">R750/week</div>
+                        <ul class="package-features">
+                            <li>Powerful 150cc bike</li>
+                            <li>Comprehensive maintenance</li>
+                            <li>GPS tracking included</li>
+                            <li>Ownership in 18 months</li>
+                        </ul>
+                    </div>
+
+                    <div class="package-option" data-package="elite">
+                        <h5>Elite — 200cc</h5>
+                        <div class="package-price">R850/week</div>
+                        <ul class="package-features">
+                            <li>High-performance 200cc</li>
+                            <li>Full maintenance + insurance</li>
+                            <li>Advanced GPS tracking</li>
+                            <li>Ownership in 18 months</li>
+                        </ul>
+                    </div>
+
+                    <div style="margin-top: 30px; padding-top: 20px; border-top: 1px solid rgba(0,0,0,0.1);">
+                        <h4>Need Help?</h4>
+                        <p style="font-size: 14px; color: var(--muted); margin-bottom: 15px;">Our team is ready to assist you with your application.</p>
+                        <a href="https://wa.me/27793681305?text=Hi%20KA-GO,%20I%20need%20help%20with%20my%20application" class="submit-btn" style="background: #25D366; display: block; text-align: center; text-decoration: none;">
+                            <i class="fab fa-whatsapp"></i> WhatsApp Support
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Success Modal -->
+    <div class="modal-overlay" id="success-modal">
+        <div class="modal">
+            <div class="modal-icon">
+                <i class="fas fa-check"></i>
+            </div>
+            <h3>Application Submitted!</h3>
+            <p>Thank you for applying with KA-GO. We'll review your application and contact you within 24-48 hours.</p>
+            <div class="modal-buttons">
+                <a href="index.html" class="modal-btn modal-btn-primary">Return to Home</a>
+                <a href="services.html" class="modal-btn modal-btn-secondary">View Services</a>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h3>KA-GO Fleet Solutions</h3>
+                    <p>Rent-to-own delivery bikes for Gauteng</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h4>Quick Links</h4>
+                    <div class="footer-links">
+                        <a href="index.html">Home</a>
+                        <a href="services.html">Services</a>
+                        <a href="shop.html">Shop</a>
+                        <a href="apply.html">Apply Now</a>
+                    </div>
+                </div>
+                <div>
+                    <h4>Contact</h4>
+                    <div class="footer-links">
+                        <a href="https://wa.me/27793681305?text=Hi%20KA-GO">WhatsApp: +27 79 368 1305</a>
+                        <a href="mailto:kagofleetsolutions@gmail.com">kagofleetsolutions@gmail.com</a>
+                        <p>Johannesburg, Gauteng</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 KA-GO Fleet Solutions. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</div>
+
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    // Package selection
+    const packageOptions = document.querySelectorAll('.package-option');
+    let selectedPackage = 'pro'; // Default selection
+
+    packageOptions.forEach(option => {
+      option.addEventListener('click', function() {
+        packageOptions.forEach(opt => opt.classList.remove('selected'));
+        this.classList.add('selected');
+        selectedPackage = this.getAttribute('data-package');
+      });
+    });
+
+    // Form submission
+    const applicationForm = document.getElementById('application-form');
+    const submitBtn = document.getElementById('submit-btn');
+    const buttonText = document.getElementById('button-text');
+    const successModal = document.getElementById('success-modal');
+
+    applicationForm.addEventListener('submit', function(e) {
+      e.preventDefault();
+
+      // Get form data
+      const formData = new FormData(this);
+      const applicationData = {
+        firstName: formData.get('firstName'),
+        lastName: formData.get('lastName'),
+        phone: formData.get('phone'),
+        email: formData.get('email'),
+        idNumber: formData.get('idNumber'),
+        suburb: formData.get('suburb'),
+        city: formData.get('city'),
+        deliveryExperience: formData.get('deliveryExperience'),
+        currentEmployment: formData.get('currentEmployment'),
+        monthlyIncome: formData.get('monthlyIncome'),
+        additionalInfo: formData.get('additionalInfo'),
+        selectedPackage: selectedPackage
+      };
+
+      // Disable button and show loading state
+      submitBtn.disabled = true;
+      buttonText.textContent = 'Processing...';
+
+      // Simulate processing delay
+      setTimeout(() => {
+        // Send application via WhatsApp
+        sendApplicationViaWhatsApp(applicationData);
+
+        // Show success modal
+        successModal.classList.add('active');
+
+        // Reset form
+        applicationForm.reset();
+        submitBtn.disabled = false;
+        buttonText.textContent = 'Submit Application';
+      }, 1500);
+    });
+
+    function sendApplicationViaWhatsApp(data) {
+      // Format package name for display
+      let packageName = '';
+      let packagePrice = '';
+
+      switch(data.selectedPackage) {
+        case 'starter':
+          packageName = 'Starter — 125cc';
+          packagePrice = 'R650/week';
+          break;
+        case 'pro':
+          packageName = 'Pro — 150cc';
+          packagePrice = 'R750/week';
+          break;
+        case 'elite':
+          packageName = 'Elite — 200cc';
+          packagePrice = 'R850/week';
+          break;
+      }
+
+      // Build WhatsApp message
+      let message = `🚀 *New KA-GO Application* 🚀\n\n`;
+      message += `*Personal Details:*\n`;
+      message += `Name: ${data.firstName} ${data.lastName}\n`;
+      message += `Phone: ${data.phone}\n`;
+      if (data.email) message += `Email: ${data.email}\n`;
+      message += `ID: ${data.idNumber}\n`;
+      message += `Location: ${data.suburb}, ${data.city}\n\n`;
+
+      message += `*Delivery Experience:*\n`;
+      message += `Experience: ${data.deliveryExperience}\n`;
+      message += `Employment: ${data.currentEmployment}\n`;
+      message += `Income: ${data.monthlyIncome}\n\n`;
+
+      message += `*Selected Package:*\n`;
+      message += `${packageName} - ${packagePrice}\n\n`;
+
+      if (data.additionalInfo) {
+        message += `*Additional Info:*\n${data.additionalInfo}\n\n`;
+      }
+
+      message += `*Application Date:* ${new Date().toLocaleDateString('en-ZA')}`;
+
+      // Encode message for URL
+      const encodedMessage = encodeURIComponent(message);
+
+      // WhatsApp number (no + or spaces, SA = 27)
+      const whatsappNumber = "27793681305";
+
+      // Open WhatsApp with pre-filled message
+      window.open(`https://wa.me/${whatsappNumber}?text=${encodedMessage}`, "_blank");
+    }
+
+    // Close modal when clicking outside
+    successModal.addEventListener('click', function(e) {
+      if (e.target === successModal) {
+        successModal.classList.remove('active');
+      }
+    });
+  });
+</script>
+</body>
+</html>

@@ -1,0 +1,1415 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KA-GO Rider Gear | Official Merchandise & Safety Equipment</title>
+    <meta name="description" content="Official KA-GO rider gear - performance shirts, riding caps, safety helmets, and delivery accessories. Quality guaranteed. Shop now with delivery across Gauteng.">
+    <meta name="theme-color" content="#FF6A00">
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "Store",
+            "name": "KA-GO Rider Gear Shop",
+            "description": "Official merchandise and riding equipment store for KA-GO Fleet Solutions",
+            "url": "https://www.kagofleetsolutions.co.za/shop.html",
+            "telephone": "+27793681305",
+            "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "Johannesburg",
+                "addressRegion": "Gauteng",
+                "addressCountry": "ZA"
+            },
+            "openingHours": "Mo-Fr 08:00-18:00, Sa 09:00-14:00",
+            "currenciesAccepted": "ZAR",
+            "paymentAccepted": "Cash, Credit Card, EFT",
+            "priceRange": "R120 - R899",
+            "hasOfferCatalog": {
+                "@type": "OfferCatalog",
+                "name": "Rider Products",
+                "itemListElement": [
+                    {
+                        "@type": "Offer",
+                        "itemOffered": {
+                            "@type": "Product",
+                            "name": "KA-GO Performance Shirt",
+                            "description": "Premium moisture-wicking performance shirt with KA-GO branding",
+                            "brand": {
+                                "@type": "Brand",
+                                "name": "KA-GO"
+                            },
+                            "size": ["S", "M", "L", "XL", "XXL"],
+                            "color": ["Black", "Orange", "Blue", "Gray"]
+                        },
+                        "price": "350",
+                        "priceCurrency": "ZAR",
+                        "availability": "https://schema.org/InStock"
+                    },
+                    {
+                        "@type": "Offer",
+                        "itemOffered": {
+                            "@type": "Product",
+                            "name": "KA-GO Rider Cap",
+                            "description": "High-quality adjustable cap with KA-GO logo",
+                            "brand": {
+                                "@type": "Brand",
+                                "name": "KA-GO"
+                            }
+                        },
+                        "price": "180",
+                        "priceCurrency": "ZAR",
+                        "availability": "https://schema.org/InStock"
+                    }
+                ]
+            }
+        }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --accent: #FF6A00;
+            --accent-dark: #e45f00;
+            --accent-light: #FFF3EB;
+            --dark: #0B0B0D;
+            --dark-light: #1A1A1D;
+            --muted: #6B6B6B;
+            --muted-light: #9E9E9E;
+            --bg: #FFFFFF;
+            --card-bg: #FFFFFF;
+            --card-border: rgba(0,0,0,0.05);
+            --radius: 16px;
+            --radius-sm: 10px;
+            --shadow: 0 4px 20px rgba(0,0,0,0.06);
+            --shadow-lg: 0 8px 30px rgba(0,0,0,0.08);
+            --shadow-xl: 0 16px 40px rgba(11,11,13,0.1);
+            --gradient: linear-gradient(135deg, #FF6A00 0%, #FF8C42 100%);
+            font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            margin: 0;
+            background: var(--bg);
+            color: var(--dark);
+            -webkit-font-smoothing: antialiased;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header */
+        header {
+            background: #fff;
+            border-bottom: 1px solid rgba(0,0,0,0.05);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.03);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            backdrop-filter: blur(10px);
+        }
+
+        .header-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 16px 0;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .logo {
+            width: 54px;
+            height: 54px;
+            border-radius: 50%;
+            background: #fff;
+            box-shadow: var(--shadow);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: transform 0.3s ease;
+        }
+
+        .logo:hover {
+            transform: scale(1.05);
+        }
+
+        .logo img {
+            width: 60px;
+            height: 60px;
+            object-fit: contain; /* ensures proper aspect ratio */
+        }
+
+        header h1 {
+            font-size: 18px;
+            font-weight: 800;
+            margin: 0;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 24px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--dark);
+            font-weight: 600;
+            transition: color 0.2s ease;
+            font-size: 15px;
+            position: relative;
+        }
+
+        nav a:after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -4px;
+            left: 0;
+            background-color: var(--accent);
+            transition: width 0.3s ease;
+        }
+
+        nav a:hover:after {
+            width: 100%;
+        }
+
+        nav a:hover {
+            color: var(--accent);
+        }
+
+        /* Top Banner */
+        .top-banner-static {
+            display: block;
+            background: var(--gradient);
+            color: white;
+            text-align: center;
+            padding: 12px;
+            font-weight: 700;
+            text-decoration: none;
+            font-size: 15px;
+            box-shadow: 0 2px 10px rgba(255,106,0,0.2);
+        }
+
+        /* Shop Hero */
+        .shop-hero {
+            background: linear-gradient(135deg, rgba(255,106,0,0.05) 0%, rgba(255,255,255,0.9) 100%);
+            padding: 80px 0;
+            text-align: center;
+            border-radius: 0 0 var(--radius) var(--radius);
+            margin-bottom: 40px;
+        }
+
+        .shop-hero h2 {
+            font-size: 48px;
+            font-weight: 800;
+            margin-bottom: 16px;
+            color: var(--dark);
+            background: linear-gradient(135deg, #0B0B0D 0%, #333 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .shop-hero p {
+            font-size: 18px;
+            color: var(--muted);
+            max-width: 700px;
+            margin: 0 auto;
+            line-height: 1.6;
+        }
+
+        /* Product Grid */
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 30px;
+            margin-bottom: 60px;
+        }
+
+        .product-card {
+            background: #fff;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow-lg);
+            border: 1px solid var(--card-border);
+            overflow: hidden;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            position: relative;
+        }
+
+        .product-card:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-xl);
+        }
+
+        .product-image {
+            display: block;
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            background: var(--accent-light);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--accent);
+            font-weight: 600;
+        }
+
+        .product-card-content {
+            padding: 20px;
+        }
+
+        .product-title-link {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .product-card h3 {
+            font-size: 18px;
+            font-weight: 700;
+            margin-bottom: 8px;
+            color: var(--dark);
+        }
+
+        .product-price {
+            font-size: 22px;
+            font-weight: 800;
+            color: var(--accent);
+            margin-bottom: 12px;
+        }
+
+        .original-price {
+            font-size: 16px;
+            color: var(--muted-light);
+            text-decoration: line-through;
+            margin-left: 8px;
+        }
+
+        .product-card p {
+            color: var(--muted);
+            font-size: 14px;
+            line-height: 1.5;
+            margin-bottom: 20px;
+        }
+
+        .action-buttons {
+            display: flex;
+            gap: 10px;
+        }
+
+        .view-more-btn {
+            flex: 1;
+            background: transparent;
+            color: var(--accent);
+            border: 1px solid var(--accent);
+            padding: 10px 16px;
+            border-radius: var(--radius-sm);
+            text-decoration: none;
+            text-align: center;
+            font-weight: 600;
+            transition: all 0.2s ease;
+        }
+
+        .view-more-btn:hover {
+            background: var(--accent-light);
+        }
+
+        .add-to-cart {
+            flex: 1;
+            background: var(--gradient);
+            color: white;
+            border: none;
+            padding: 10px 16px;
+            border-radius: var(--radius-sm);
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            box-shadow: 0 2px 8px rgba(255,106,0,0.2);
+        }
+
+        .add-to-cart:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(255,106,0,0.3);
+        }
+
+        .coming-soon {
+            width: 100%;
+            background: var(--muted-light);
+            color: white;
+            border: none;
+            padding: 10px 16px;
+            border-radius: var(--radius-sm);
+            font-weight: 600;
+            cursor: not-allowed;
+            opacity: 0.7;
+        }
+
+        .badge {
+            position: absolute;
+            top: 12px;
+            right: 12px;
+            background: var(--gradient);
+            color: white;
+            padding: 4px 10px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 700;
+            box-shadow: 0 2px 8px rgba(255,106,0,0.3);
+        }
+
+        /* Cart Section */
+        .cart-container {
+            background: #fff;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow-lg);
+            border: 1px solid var(--card-border);
+            padding: 30px;
+            margin-top: 40px;
+        }
+
+        .cart-container h3 {
+            font-size: 24px;
+            margin-bottom: 20px;
+            color: var(--dark);
+            border-bottom: 2px solid var(--accent-light);
+            padding-bottom: 10px;
+        }
+
+        .cart-items {
+            margin-bottom: 20px;
+            max-height: 300px;
+            overflow-y: auto;
+        }
+
+        .cart-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 12px 0;
+            border-bottom: 1px solid rgba(0,0,0,0.05);
+        }
+
+        .cart-item-name {
+            flex: 1;
+            color: var(--dark);
+        }
+
+        .cart-item-price {
+            font-weight: 600;
+            color: var(--accent);
+            margin: 0 15px;
+        }
+
+        .remove-item {
+            background: none;
+            border: none;
+            color: var(--muted-light);
+            font-size: 18px;
+            cursor: pointer;
+            transition: color 0.2s ease;
+        }
+
+        .remove-item:hover {
+            color: var(--accent);
+        }
+
+        .empty-cart {
+            text-align: center;
+            color: var(--muted);
+            padding: 20px;
+        }
+
+        .cart-total {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 0;
+            border-top: 2px solid var(--accent-light);
+            font-size: 18px;
+            font-weight: 700;
+        }
+
+        #cart-total {
+            color: var(--accent);
+            font-size: 22px;
+        }
+
+        /* EFT Instructions */
+        .eft-instructions {
+            background: var(--accent-light);
+            padding: 20px;
+            border-radius: var(--radius-sm);
+            margin: 20px 0;
+            border-left: 4px solid var(--accent);
+        }
+
+        .eft-instructions h4 {
+            margin-bottom: 15px;
+            color: var(--dark);
+        }
+
+        .eft-instructions p {
+            margin-bottom: 8px;
+            color: var(--dark);
+        }
+
+        .eft-instructions strong {
+            color: var(--accent);
+        }
+
+        /* Checkout Form */
+        .checkout-form {
+            margin-top: 30px;
+        }
+
+        .checkout-form h4 {
+            margin-bottom: 15px;
+            color: var(--dark);
+        }
+
+        .checkout-form input {
+            width: 100%;
+            padding: 12px 16px;
+            margin-bottom: 15px;
+            border: 1px solid rgba(0,0,0,0.1);
+            border-radius: var(--radius-sm);
+            font-size: 16px;
+            transition: border 0.3s ease;
+        }
+
+        .checkout-form input:focus {
+            outline: none;
+            border-color: var(--accent);
+            box-shadow: 0 0 0 3px rgba(255,106,0,0.1);
+        }
+
+        .checkout-btn {
+            width: 100%;
+            background: var(--gradient);
+            color: white;
+            border: none;
+            padding: 16px;
+            border-radius: var(--radius);
+            font-size: 16px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 12px rgba(255,106,0,0.25);
+        }
+
+        .checkout-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 16px rgba(255,106,0,0.35);
+        }
+
+        /* Popup Styles */
+        .popup-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(11,11,13,0.8);
+            display: none;
+            align-items: center;
+            justify-content: center;
+            z-index: 1000;
+            padding: 20px;
+            backdrop-filter: blur(5px);
+        }
+
+        .popup-content {
+            background: white;
+            border-radius: var(--radius);
+            width: 100%;
+            max-width: 500px;
+            max-height: 90vh;
+            overflow-y: auto;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            position: relative;
+            animation: modalAppear 0.3s ease;
+        }
+
+        @keyframes modalAppear {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .popup-close {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            background: none;
+            border: none;
+            font-size: 24px;
+            cursor: pointer;
+            color: var(--muted);
+            z-index: 10;
+        }
+
+        .popup-title {
+            padding: 20px 20px 0;
+            font-size: 22px;
+            color: var(--dark);
+        }
+
+        .popup-product-info {
+            display: flex;
+            padding: 20px;
+            gap: 15px;
+            border-bottom: 1px solid rgba(0,0,0,0.05);
+        }
+
+        .popup-product-image {
+            width: 100px;
+            height: 100px;
+            background: var(--accent-light);
+            border-radius: var(--radius-sm);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--accent);
+            font-weight: 600;
+        }
+
+        .popup-product-details {
+            flex: 1;
+        }
+
+        .popup-product-name {
+            font-size: 18px;
+            font-weight: 700;
+            margin-bottom: 5px;
+            color: var(--dark);
+        }
+
+        .popup-product-price {
+            font-size: 20px;
+            font-weight: 800;
+            color: var(--accent);
+        }
+
+        .popup-thumbnails {
+            display: flex;
+            gap: 10px;
+            padding: 0 20px;
+            margin-bottom: 20px;
+            overflow-x: auto;
+        }
+
+        .popup-thumbnail {
+            width: 60px;
+            height: 60px;
+            border-radius: 8px;
+            overflow: hidden;
+            cursor: pointer;
+            border: 2px solid transparent;
+            opacity: 0.7;
+            transition: all 0.2s ease;
+            background: var(--accent-light);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--accent);
+            font-size: 12px;
+            font-weight: 600;
+        }
+
+        .popup-thumbnail.active {
+            border-color: var(--accent);
+            opacity: 1;
+        }
+
+        .variant-selector {
+            padding: 0 20px;
+            margin-bottom: 20px;
+        }
+
+        .variant-label {
+            display: block;
+            margin-bottom: 10px;
+            font-weight: 600;
+            color: var(--dark);
+        }
+
+        .variant-options {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .variant-option {
+            padding: 8px 16px;
+            border: 1px solid rgba(0,0,0,0.1);
+            border-radius: var(--radius-sm);
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .variant-option.selected {
+            background: var(--accent);
+            color: white;
+            border-color: var(--accent);
+        }
+
+        .quantity-selector {
+            padding: 0 20px;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .quantity-label {
+            font-weight: 600;
+            color: var(--dark);
+        }
+
+        .quantity-controls {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .quantity-btn {
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            border: 1px solid rgba(0,0,0,0.1);
+            background: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .quantity-btn:hover {
+            background: var(--accent-light);
+            border-color: var(--accent);
+        }
+
+        .quantity-input {
+            width: 50px;
+            text-align: center;
+            padding: 8px;
+            border: 1px solid rgba(0,0,0,0.1);
+            border-radius: var(--radius-sm);
+        }
+
+        .popup-add-to-cart {
+            width: calc(100% - 40px);
+            margin: 0 20px 20px;
+            background: var(--gradient);
+            color: white;
+            border: none;
+            padding: 16px;
+            border-radius: var(--radius);
+            font-size: 16px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .popup-add-to-cart.added {
+            background: #25D366;
+        }
+
+        .popup-add-to-cart:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(255,106,0,0.3);
+        }
+
+        /* Footer */
+        footer {
+            background: #0B0B0D;
+            padding: 60px 0 30px;
+            color: #fff;
+            margin-top: 80px;
+        }
+
+        .footer-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 40px;
+            align-items: flex-start;
+            justify-content: space-between;
+        }
+
+        footer h3 {
+            color: #fff;
+            margin-bottom: 16px;
+        }
+
+        footer p, footer a {
+            color: rgba(255,255,255,0.7);
+            text-decoration: none;
+            transition: color 0.2s ease;
+        }
+
+        footer a:hover {
+            color: var(--accent);
+        }
+
+        .footer-links {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 16px;
+            margin-top: 20px;
+        }
+
+        .social-links a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 50%;
+            transition: all 0.3s ease;
+        }
+
+        .social-links a:hover {
+            background: var(--accent);
+            transform: translateY(-3px);
+        }
+
+        .footer-bottom {
+            text-align: center;
+            margin-top: 60px;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            color: rgba(255,255,255,0.5);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .header-inner {
+                flex-direction: column;
+                gap: 16px;
+            }
+
+            nav ul {
+                gap: 16px;
+            }
+
+            .shop-hero h2 {
+                font-size: 36px;
+            }
+
+            .product-grid {
+                grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            }
+
+            .action-buttons {
+                flex-direction: column;
+            }
+
+            .footer-grid {
+                flex-direction: column;
+                text-align: center;
+                gap: 30px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .shop-hero h2 {
+                font-size: 32px;
+            }
+
+            .product-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .popup-product-info {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="page-wrapper">
+    <a href="#products" class="top-banner-static">
+        🚀 Rider Gear Launch Sale! Limited Time Only 🚀
+    </a>
+    <header>
+        <div class="container header-inner">
+            <div class="brand">
+                <div class="logo">
+                    <!-- KA-GO Logo -->
+                    <img src="Images/KAGO-Logo.png" alt="KAGO Logo" class="logo static-logo">
+                </div>
+                <div>
+                    <h1>KA-GO Rider Gear</h1>
+                    <div style="color:var(--muted);font-size:13px">Official merchandise for delivery riders</div>
+                </div>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="shop.html">Shop</a></li>
+                    <li><a href="apply.html">Apply</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Shop Hero -->
+    <section class="shop-hero">
+        <div class="container">
+            <h2>KA-GO Rider Gear</h2>
+            <p>Premium performance apparel and safety equipment designed specifically for delivery riders. Look professional, ride safe, and represent the KA-GO brand.</p>
+        </div>
+    </section>
+
+    <section class="container">
+        <div class="product-grid" id="products">
+            <!-- Performance Shirt -->
+            <div class="product-card">
+                <div class="badge">BEST SELLER</div>
+                <div class="product-image">
+                    KA-GO Performance Shirt
+                </div>
+                <div class="product-card-content">
+                    <h3>KA-GO Performance Shirt</h3>
+                    <div class="product-price">
+                        R350.00
+                        <span class="original-price">R450.00</span>
+                    </div>
+                    <p>Moisture-wicking fabric with KA-GO branding. Perfect for long delivery shifts.</p>
+                    <div class="action-buttons">
+                        <a href="#" class="view-more-btn">View Details</a>
+                        <button class="add-to-cart"
+                                data-product="KA-GO Performance Shirt"
+                                data-price="350"
+                                data-colors='["Black", "Orange", "Blue", "Gray"]'
+                                data-sizes='["S", "M", "L", "XL", "XXL"]'>Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Rider Cap -->
+            <div class="product-card">
+                <div class="badge">NEW</div>
+                <div class="product-image">
+                    KA-GO Rider Cap
+                </div>
+                <div class="product-card-content">
+                    <h3>KA-GO Rider Cap</h3>
+                    <div class="product-price">
+                        R180.00
+                    </div>
+                    <p>Adjustable cap with KA-GO logo. Sun protection with style.</p>
+                    <div class="action-buttons">
+                        <a href="#" class="view-more-btn">View Details</a>
+                        <button class="add-to-cart"
+                                data-product="KA-GO Rider Cap"
+                                data-price="180"
+                                data-colors='["Black", "Navy", "Orange"]'
+                                data-sizes='["One Size"]'>Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Safety Helmet -->
+            <div class="product-card">
+                <div class="product-image">
+                    KA-GO Safety Helmet
+                </div>
+                <div class="product-card-content">
+                    <h3>KA-GO Safety Helmet</h3>
+                    <div class="product-price">
+                        R650.00
+                        <span class="original-price">R750.00</span>
+                    </div>
+                    <p>DOT-approved helmet with KA-GO branding. Safety meets style.</p>
+                    <div class="action-buttons">
+                        <a href="#" class="view-more-btn">View Details</a>
+                        <button class="add-to-cart"
+                                data-product="KA-GO Safety Helmet"
+                                data-price="650"
+                                data-colors='["Matte Black", "White", "Orange"]'
+                                data-sizes='["S", "M", "L", "XL"]'>Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Riding Shoes -->
+            <div class="product-card">
+                <div class="product-image">
+                    KA-GO Riding Shoes
+                </div>
+                <div class="product-card-content">
+                    <h3>KA-GO Riding Shoes</h3>
+                    <div class="product-price">
+                        R899.00
+                    </div>
+                    <p>Durable, non-slip riding shoes designed for delivery riders.</p>
+                    <div class="action-buttons">
+                        <a href="#" class="view-more-btn">View Details</a>
+                        <button class="add-to-cart"
+                                data-product="KA-GO Riding Shoes"
+                                data-price="899"
+                                data-colors='["Black", "Brown", "Gray"]'
+                                data-sizes='["38", "39", "40", "41", "42", "43", "44"]'>Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tribal Wristbands -->
+            <div class="product-card">
+                <div class="badge">POPULAR</div>
+                <div class="product-image">
+                    KA-GO Tribal Wristbands
+                </div>
+                <div class="product-card-content">
+                    <h3>KA-GO Tribal Wristbands</h3>
+                    <div class="product-price">
+                        R120.00
+                    </div>
+                    <p>Set of 3 tribal-style wristbands with KA-GO colors.</p>
+                    <div class="action-buttons">
+                        <a href="#" class="view-more-btn">View Details</a>
+                        <button class="add-to-cart"
+                                data-product="KA-GO Tribal Wristbands"
+                                data-price="120"
+                                data-colors='["Black/Orange", "Gray/Orange", "Navy/Orange"]'
+                                data-sizes='["One Size"]'>Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Riding Gloves -->
+            <div class="product-card">
+                <div class="product-image">
+                    KA-GO Riding Gloves
+                </div>
+                <div class="product-card-content">
+                    <h3>KA-GO Riding Gloves</h3>
+                    <div class="product-price">
+                        R280.00
+                    </div>
+                    <p>Protective riding gloves with enhanced grip and KA-GO branding.</p>
+                    <div class="action-buttons">
+                        <button class="coming-soon" disabled>Coming Soon</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Rain Jacket -->
+            <div class="product-card">
+                <div class="product-image">
+                    KA-GO Rain Jacket
+                </div>
+                <div class="product-card-content">
+                    <h3>KA-GO Rain Jacket</h3>
+                    <div class="product-price">
+                        R450.00
+                    </div>
+                    <p>Waterproof jacket with reflective elements for rainy delivery shifts.</p>
+                    <div class="action-buttons">
+                        <button class="coming-soon" disabled>Coming Soon</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Delivery Backpack -->
+            <div class="product-card">
+                <div class="product-image">
+                    KA-GO Delivery Backpack
+                </div>
+                <div class="product-card-content">
+                    <h3>KA-GO Delivery Backpack</h3>
+                    <div class="product-price">
+                        R550.00
+                    </div>
+                    <p>Insulated backpack designed specifically for food delivery riders.</p>
+                    <div class="action-buttons">
+                        <button class="coming-soon" disabled>Coming Soon</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Cart Section -->
+        <div class="cart-container">
+            <h3>Your Order</h3>
+            <div class="cart-items">
+                <!-- Items will be added here by JavaScript -->
+            </div>
+            <div class="cart-total">
+                <p>Total: <span id="cart-total">R0.00</span></p>
+            </div>
+
+            <!-- EFT Instructions -->
+            <div id="eft-instructions" class="eft-instructions">
+                <h4>EFT Payment Instructions</h4>
+                <p>Please make payment to:</p>
+                <p><strong>Bank:</strong> First National Bank</p>
+                <p><strong>Account Name:</strong> KA-GO Fleet Solutions</p>
+                <p><strong>Account Number:</strong> 63116923946</p>
+                <p><strong>Branch Code:</strong> 250655</p>
+                <p><strong>Reference:</strong> Your Name + Order#</p>
+                <p>Send proof of payment to: </p>
+                <p><strong>079 368 1305</strong></p>
+            </div>
+
+            <!-- Shipping Form -->
+            <form id="checkout-form" class="checkout-form">
+                <h4>Customer Details</h4>
+                <input type="text" name="name" placeholder="Full Name" required>
+                <input type="email" name="email" placeholder="Email" required>
+                <input type="tel" name="phone" placeholder="Phone Number" required>
+                <input type="text" name="address" placeholder="Delivery Address" required>
+
+                <button type="submit" id="submit-order" class="checkout-btn">
+                    <span id="button-text">Place Order</span>
+                </button>
+            </form>
+        </div>
+    </section>
+</div>
+
+<!-- Add to Cart Popup -->
+<div class="popup-overlay" id="add-to-cart-popup">
+    <div class="popup-content">
+        <button class="popup-close" id="popup-close">&times;</button>
+        <h3 class="popup-title">Select Options</h3>
+
+        <div class="popup-product-info">
+            <div class="popup-product-image">
+                <!-- Product image will be added dynamically -->
+            </div>
+            <div class="popup-product-details">
+                <div class="popup-product-name" id="popup-product-name"></div>
+                <div class="popup-product-price" id="popup-product-price"></div>
+            </div>
+        </div>
+
+        <div class="variant-selector">
+            <span class="variant-label">Color:</span>
+            <div class="variant-options" id="color-options">
+                <!-- Color options will be added dynamically -->
+            </div>
+        </div>
+
+        <div class="variant-selector">
+            <span class="variant-label">Size:</span>
+            <div class="variant-options" id="size-options">
+                <!-- Size options will be added dynamically -->
+            </div>
+        </div>
+
+        <div class="quantity-selector">
+            <span class="quantity-label">Quantity:</span>
+            <div class="quantity-controls">
+                <button class="quantity-btn" id="popup-decrease-qty">-</button>
+                <input type="number" class="quantity-input" id="popup-quantity" value="1" min="1" max="10">
+                <button class="quantity-btn" id="popup-increase-qty">+</button>
+            </div>
+        </div>
+
+        <button class="popup-add-to-cart" id="popup-add-to-cart-btn">Add to Cart</button>
+    </div>
+</div>
+
+<footer>
+    <div class="container">
+        <div class="footer-grid">
+            <div>
+                <h3>KA-GO Fleet Solutions</h3>
+                <p>Rent-to-own delivery bikes for Gauteng</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            <div>
+                <h4>Quick Links</h4>
+                <div class="footer-links">
+                    <a href="index.html">Home</a>
+                    <a href="services.html">Services</a>
+                    <a href="shop.html">Shop</a>
+                    <a href="apply.html">Apply Now</a>
+                </div>
+            </div>
+            <div>
+                <h4>Contact</h4>
+                <div class="footer-links">
+                    <a href="https://wa.me/27793681305?text=Hi%20KA-GO">WhatsApp: +27 79 368 1305</a>
+                    <a href="mailto:kagofleetsolutions@gmail.com">kagofleetsolutions@gmail.com</a>
+                    <p>Johannesburg, Gauteng</p>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025 KA-GO Fleet Solutions. All rights reserved.</p>
+        </div>
+    </div>
+</footer>
+
+<!-- Custom JavaScript -->
+<script>
+  document.addEventListener('DOMContentLoaded', function() {
+    // Initialize cart from localStorage or empty array
+    let cart = JSON.parse(localStorage.getItem('kagoCart')) || [];
+    const cartItemsEl = document.querySelector('.cart-items');
+    const cartTotalEl = document.getElementById('cart-total');
+    const checkoutForm = document.getElementById('checkout-form');
+
+    // Popup elements
+    const popup = document.getElementById('add-to-cart-popup');
+    const popupClose = document.getElementById('popup-close');
+    const popupProductImage = document.querySelector('.popup-product-image');
+    const popupProductName = document.getElementById('popup-product-name');
+    const popupProductPrice = document.getElementById('popup-product-price');
+    const colorOptions = document.getElementById('color-options');
+    const sizeOptions = document.getElementById('size-options');
+    const popupQuantity = document.getElementById('popup-quantity');
+    const popupDecreaseQty = document.getElementById('popup-decrease-qty');
+    const popupIncreaseQty = document.getElementById('popup-increase-qty');
+    const popupAddToCartBtn = document.getElementById('popup-add-to-cart-btn');
+
+    let currentProduct = null;
+
+    // -----------------------------
+    // Add to cart button click
+    // -----------------------------
+    document.querySelectorAll('.add-to-cart').forEach(button => {
+      button.addEventListener('click', function() {
+        const product = this.getAttribute('data-product');
+        const price = parseFloat(this.getAttribute('data-price'));
+        const colors = JSON.parse(this.getAttribute('data-colors'));
+        const sizes = JSON.parse(this.getAttribute('data-sizes'));
+
+        currentProduct = { name: product, price, colors, sizes };
+
+        // Populate popup
+        popupProductImage.innerHTML = product;
+        popupProductName.textContent = product;
+        popupProductPrice.textContent = `R${price.toFixed(2)}`;
+
+        // Populate color options
+        colorOptions.innerHTML = '';
+        colors.forEach((color, index) => {
+          const colorOption = document.createElement('div');
+          colorOption.className = `variant-option ${index === 0 ? 'selected' : ''}`;
+          colorOption.textContent = color;
+          colorOption.dataset.color = color;
+
+          colorOption.addEventListener('click', function() {
+            document.querySelectorAll('#color-options .variant-option').forEach(opt => opt.classList.remove('selected'));
+            this.classList.add('selected');
+          });
+
+          colorOptions.appendChild(colorOption);
+        });
+
+        // Populate size options
+        sizeOptions.innerHTML = '';
+        sizes.forEach((size, index) => {
+          const sizeOption = document.createElement('div');
+          sizeOption.className = `variant-option ${index === 0 ? 'selected' : ''}`;
+          sizeOption.textContent = size;
+
+          sizeOption.addEventListener('click', function() {
+            document.querySelectorAll('#size-options .variant-option').forEach(opt => opt.classList.remove('selected'));
+            this.classList.add('selected');
+          });
+
+          sizeOptions.appendChild(sizeOption);
+        });
+
+        popupQuantity.value = 1;
+        popup.style.display = 'flex';
+      });
+    });
+
+    // -----------------------------
+    // Close popup
+    // -----------------------------
+    popupClose.addEventListener('click', () => popup.style.display = 'none');
+    popup.addEventListener('click', e => { if (e.target === popup) popup.style.display = 'none'; });
+
+    // -----------------------------
+    // Quantity controls
+    // -----------------------------
+    popupDecreaseQty.addEventListener('click', () => {
+      let val = parseInt(popupQuantity.value);
+      if (val > 1) popupQuantity.value = val - 1;
+    });
+    popupIncreaseQty.addEventListener('click', () => {
+      let val = parseInt(popupQuantity.value);
+      if (val < 10) popupQuantity.value = val + 1;
+    });
+
+    // -----------------------------
+    // Add to cart from popup
+    // -----------------------------
+    popupAddToCartBtn.addEventListener('click', () => {
+      if (!currentProduct) return;
+
+      const selectedColor = document.querySelector('#color-options .variant-option.selected').textContent;
+      const selectedSize = document.querySelector('#size-options .variant-option.selected').textContent;
+      const quantity = parseInt(popupQuantity.value);
+      const variantName = `${currentProduct.name} - ${selectedColor}, ${selectedSize}`;
+
+      for (let i = 0; i < quantity; i++) {
+        cart.push({
+          id: Date.now().toString(36) + Math.random().toString(36).substr(2, 5),
+          name: variantName,
+          price: currentProduct.price
+        });
+      }
+
+      localStorage.setItem('kagoCart', JSON.stringify(cart));
+      updateCart();
+
+      const originalText = popupAddToCartBtn.textContent;
+      popupAddToCartBtn.textContent = '✓ Added to Cart!';
+      popupAddToCartBtn.classList.add('added');
+
+      setTimeout(() => {
+        popupAddToCartBtn.textContent = originalText;
+        popupAddToCartBtn.classList.remove('added');
+        popup.style.display = 'none';
+      }, 1500);
+    });
+
+    // -----------------------------
+    // Update cart display
+    // -----------------------------
+    function updateCart() {
+      cartItemsEl.innerHTML = '';
+
+      if (cart.length === 0) {
+        cartItemsEl.innerHTML = '<p class="empty-cart">Your cart is empty</p>';
+        cartTotalEl.textContent = 'R0.00';
+        return;
+      }
+
+      cart.forEach(item => {
+        const itemEl = document.createElement('div');
+        itemEl.className = 'cart-item';
+        itemEl.dataset.id = item.id;
+        itemEl.innerHTML = `
+                <span class="cart-item-name">${item.name}</span>
+                <span class="cart-item-price">R${item.price.toFixed(2)}</span>
+                <button class="remove-item" data-id="${item.id}" aria-label="Remove item">&times;</button>
+            `;
+        cartItemsEl.appendChild(itemEl);
+      });
+
+      const total = cart.reduce((sum, item) => sum + item.price, 0);
+      cartTotalEl.textContent = `R${total.toFixed(2)}`;
+
+      document.querySelectorAll('.remove-item').forEach(button => {
+        button.addEventListener('click', function() {
+          const id = this.getAttribute('data-id');
+          cart = cart.filter(item => item.id !== id);
+          localStorage.setItem('kagoCart', JSON.stringify(cart));
+          updateCart();
+        });
+      });
+    }
+
+    // -----------------------------
+    // Checkout form
+    // -----------------------------
+    checkoutForm.addEventListener('submit', e => {
+      e.preventDefault();
+      if (cart.length === 0) return alert('Your cart is empty!');
+
+      const formData = new FormData(checkoutForm);
+      const order = {
+        customer: {
+          name: formData.get('name'),
+          email: formData.get('email'),
+          phone: formData.get('phone'),
+          address: formData.get('address')
+        },
+        items: [...cart],
+        total: cart.reduce((sum, item) => sum + item.price, 0),
+        paymentMethod: 'eft',
+        date: new Date().toISOString(),
+        orderRef: 'KAGO' + Date.now().toString().slice(-6)
+      };
+
+      processEFTPayment(order);
+    });
+
+    function processEFTPayment(order) {
+      // Build WhatsApp message
+      let message = `🛒 *New KA-GO Order* - ${order.orderRef}\n\n` +
+          `👤 *Customer Info:*\n` +
+          `Name: ${order.customer.name}\n` +
+          `Email: ${order.customer.email}\n` +
+          `Phone: ${order.customer.phone}\n` +
+          `Address: ${order.customer.address}\n\n` +
+
+          `📦 *Items:*\n`;
+
+      order.items.forEach((item, i) => {
+        message += `${i+1}. ${item.name} - R${item.price.toFixed(2)}\n`;
+      });
+
+      message += `\n💰 *Total:* R${order.total.toFixed(2)}\n\n` +
+          `🏦 *Payment Method:* EFT\n` +
+          `Reference: ${order.customer.name} ${order.orderRef}\n\n` +
+          `⚡ Please send proof of payment to this number.`;
+
+      // Encode message for URL
+      const encodedMessage = encodeURIComponent(message);
+
+      // Your WhatsApp number (no + or spaces, SA = 27)
+      const whatsappNumber = "27793681305"; // 0793681305 in intl format
+
+      // Redirect to WhatsApp
+      window.open(`https://wa.me/${whatsappNumber}?text=${encodedMessage}`, "_blank");
+
+      // Clear cart afterwards
+      cart = [];
+      localStorage.removeItem('kagoCart');
+      updateCart();
+      checkoutForm.reset();
+    }
+
+    // Initialize cart on page load
+    updateCart();
+  });
+</script>
+</body>
+</html>

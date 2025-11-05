@@ -1,0 +1,785 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | KA-GO Fleet Solutions</title>
+    <meta name="description" content="Meet the founders of KA-GO Fleet Solutions - Andrew Lawry and Kurt Burgess. Empowering communities through accessible vehicle ownership.">
+    <meta name="theme-color" content="#FF6A00">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --accent: #FF6A00;
+            --accent-dark: #e45f00;
+            --accent-light: #FFF3EB;
+            --dark: #0B0B0D;
+            --dark-light: #1A1A1D;
+            --muted: #6B6B6B;
+            --muted-light: #9E9E9E;
+            --bg: #FFFFFF;
+            --card-bg: #FFFFFF;
+            --card-border: rgba(0,0,0,0.05);
+            --radius: 16px;
+            --radius-sm: 10px;
+            --shadow: 0 4px 20px rgba(0,0,0,0.06);
+            --shadow-lg: 0 8px 30px rgba(0,0,0,0.08);
+            --shadow-xl: 0 16px 40px rgba(11,11,13,0.1);
+            --gradient: linear-gradient(135deg, #FF6A00 0%, #FF8C42 100%);
+            font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            margin: 0;
+            background: var(--bg);
+            color: var(--dark);
+            -webkit-font-smoothing: antialiased;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header */
+        header {
+            background: #fff;
+            border-bottom: 1px solid rgba(0,0,0,0.05);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.03);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            backdrop-filter: blur(10px);
+        }
+
+        .header-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 16px 0;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .logo {
+            width: 54px;
+            height: 54px;
+            border-radius: 50%;
+            background: #fff;
+            box-shadow: var(--shadow);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: transform 0.3s ease;
+        }
+
+        .logo:hover {
+            transform: scale(1.05);
+        }
+
+        .logo img {
+            width: 40px;
+            height: 40px;
+            object-fit: contain;
+        }
+
+        header h1 {
+            font-size: 18px;
+            font-weight: 800;
+            margin: 0;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 24px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--dark);
+            font-weight: 600;
+            transition: color 0.2s ease;
+            font-size: 15px;
+            position: relative;
+        }
+
+        nav a:after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -4px;
+            left: 0;
+            background-color: var(--accent);
+            transition: width 0.3s ease;
+        }
+
+        nav a:hover:after {
+            width: 100%;
+        }
+
+        nav a:hover {
+            color: var(--accent);
+        }
+
+        /* Hero Section */
+        .about-hero {
+            background-image: url('Images/BigBoy3.jpg'); /* make sure the path is correct */
+            background-size: cover;       /* ensures it covers the entire section */
+            background-position: center;  /* centers the image */
+            background-repeat: no-repeat; /* prevents tiling */
+            padding: 100px 0 80px;
+            text-align: center;
+            border-radius: 0 0 var(--radius) var(--radius);
+            position: relative;
+            color: white;                 /* optional: text color to stand out */
+        }
+
+        /* Optional: dark overlay to make text more readable */
+        .about-hero::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.4); /* adjust opacity as needed */
+            z-index: 0;
+        }
+
+        .about-hero .container {
+            position: relative;
+            z-index: 1;
+        }
+
+
+        .about-hero h2 {
+            font-size: 48px;
+            font-weight: 800;
+            margin-bottom: 20px;
+            background: none;
+            -webkit-text-fill-color: white;
+        }
+
+        .about-hero p {
+            font-size: 18px;
+            color: rgba(255,255,255,0.9);
+            max-width: 700px;
+            margin: 0 auto;
+            line-height: 1.6;
+        }
+
+        /* Mission Section */
+        .mission-section {
+            padding: 80px 0;
+            text-align: center;
+        }
+
+        .mission-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .mission-content h3 {
+            font-size: 36px;
+            margin-bottom: 20px;
+            color: var(--dark);
+        }
+
+        .mission-content p {
+            font-size: 18px;
+            color: var(--muted);
+            line-height: 1.7;
+            margin-bottom: 30px;
+        }
+
+        .mission-stats {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            margin-top: 50px;
+            flex-wrap: wrap;
+        }
+
+        .mission-stat {
+            text-align: center;
+        }
+
+        .stat-number {
+            font-size: 42px;
+            font-weight: 800;
+            color: var(--accent);
+            margin-bottom: 8px;
+        }
+
+        .stat-label {
+            color: var(--muted);
+            font-size: 16px;
+        }
+
+        /* Founders Section */
+        .founders-section {
+            padding: 80px 0;
+            background: linear-gradient(to bottom, #f9f9f9 0%, #ffffff 100%);
+            border-radius: var(--radius);
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .section-header h3 {
+            font-size: 42px;
+            font-weight: 800;
+            margin-bottom: 16px;
+            color: var(--dark);
+            position: relative;
+            display: inline-block;
+        }
+
+        .section-header h3:after {
+            content: '';
+            position: absolute;
+            width: 60px;
+            height: 4px;
+            background: var(--gradient);
+            bottom: -12px;
+            left: 50%;
+            transform: translateX(-50%);
+            border-radius: 2px;
+        }
+
+        .section-header p {
+            color: var(--muted);
+            font-size: 18px;
+            max-width: 700px;
+            margin: 24px auto 0;
+        }
+
+        .founders-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+        }
+
+        .founder-card {
+            background: #fff;
+            padding: 40px;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow-lg);
+            border: 1px solid var(--card-border);
+            text-align: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .founder-card:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: var(--gradient);
+        }
+
+        .founder-card:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-xl);
+        }
+
+        .founder-image {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            margin: 0 auto 20px;
+            background: var(--accent-light);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--accent);
+            font-size: 60px;
+            border: 4px solid white;
+            box-shadow: var(--shadow);
+        }
+
+        .founder-card h4 {
+            font-size: 24px;
+            margin-bottom: 8px;
+            color: var(--dark);
+        }
+
+        .founder-title {
+            color: var(--accent);
+            font-weight: 700;
+            margin-bottom: 16px;
+            font-size: 16px;
+        }
+
+        .founder-bio {
+            color: var(--muted);
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        .founder-quote {
+            font-style: italic;
+            color: var(--muted);
+            border-left: 3px solid var(--accent);
+            padding-left: 15px;
+            margin: 20px 0;
+            text-align: left;
+        }
+
+        /* Values Section */
+        .values-section {
+            padding: 80px 0;
+        }
+
+        .values-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .value-card {
+            background: #fff;
+            padding: 30px;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow-lg);
+            border: 1px solid var(--card-border);
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+
+        .value-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .value-icon {
+            width: 70px;
+            height: 70px;
+            background: var(--accent-light);
+            color: var(--accent);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 30px;
+            margin: 0 auto 20px;
+        }
+
+        .value-card h4 {
+            font-size: 20px;
+            margin-bottom: 12px;
+            color: var(--dark);
+        }
+
+        .value-card p {
+            color: var(--muted);
+            line-height: 1.6;
+        }
+
+        /* CTA Section */
+        .cta-section {
+            padding: 80px 0;
+            text-align: center;
+            background: linear-gradient(135deg, rgba(255,106,0,0.05) 0%, rgba(255,255,255,0.9) 100%);
+            border-radius: var(--radius);
+        }
+
+        .cta-content {
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        .cta-content h3 {
+            font-size: 36px;
+            margin-bottom: 20px;
+            color: var(--dark);
+        }
+
+        .cta-content p {
+            font-size: 18px;
+            color: var(--muted);
+            margin-bottom: 30px;
+            line-height: 1.6;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 16px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .cta {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: var(--gradient);
+            color: white;
+            padding: 16px 28px;
+            border-radius: var(--radius);
+            text-decoration: none;
+            font-weight: 700;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 16px rgba(255,106,0,0.25);
+            font-size: 16px;
+        }
+
+        .cta:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(255,106,0,0.35);
+        }
+
+        .cta-secondary {
+            background: white;
+            color: var(--accent);
+            border: 1px solid var(--accent);
+        }
+
+        .cta-secondary:hover {
+            background: var(--accent-light);
+        }
+
+        /* Footer */
+        footer {
+            background: #0B0B0D;
+            padding: 80px 0 40px;
+            color: #fff;
+            margin-top: 100px;
+        }
+
+        .footer-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 40px;
+            align-items: flex-start;
+            justify-content: space-between;
+        }
+
+        footer h3 {
+            color: #fff;
+            margin-bottom: 16px;
+        }
+
+        footer p, footer a {
+            color: rgba(255,255,255,0.7);
+            text-decoration: none;
+            transition: color 0.2s ease;
+        }
+
+        footer a:hover {
+            color: var(--accent);
+        }
+
+        .footer-links {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 16px;
+            margin-top: 20px;
+        }
+
+        .social-links a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 50%;
+            transition: all 0.3s ease;
+        }
+
+        .social-links a:hover {
+            background: var(--accent);
+            transform: translateY(-3px);
+        }
+
+        .footer-bottom {
+            text-align: center;
+            margin-top: 60px;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            color: rgba(255,255,255,0.5);
+        }
+
+        /* Responsive */
+        @media (max-width: 1024px) {
+            .about-hero h2 {
+                font-size: 42px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .header-inner {
+                flex-direction: column;
+                gap: 16px;
+            }
+
+            nav ul {
+                gap: 16px;
+            }
+
+            .about-hero {
+                padding: 80px 0 60px;
+            }
+
+            .about-hero h2 {
+                font-size: 36px;
+            }
+
+            .section-header h3 {
+                font-size: 36px;
+            }
+
+            .founder-card {
+                padding: 30px 24px;
+            }
+
+            .cta-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .cta {
+                width: 100%;
+                justify-content: center;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .about-hero h2 {
+                font-size: 32px;
+            }
+
+            .section-header h3 {
+                font-size: 30px;
+            }
+
+            .mission-stats {
+                gap: 20px;
+            }
+
+            .stat-number {
+                font-size: 36px;
+            }
+
+            .founder-card {
+                padding: 24px 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="page-wrapper">
+    <header>
+        <div class="container header-inner">
+            <div class="brand">
+                <div class="logo">
+                    <img src="Images/KAGO-Logo.png" alt="KAGO Logo" class="logo static-logo">
+                </div>
+                <div>
+                    <h1>KA-GO Fleet Solutions</h1>
+                    <div style="color:var(--muted);font-size:13px">Rent-to-own bikes for Gauteng delivery drivers</div>
+                </div>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="shop.html">Shop</a></li>
+                    <li><a href="apply.html">Apply</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="about-hero">
+        <div class="container">
+            <h2>Our Story</h2>
+            <p>Founded by Andrew Lawry and Kurt Burgess, KA-GO Fleet Solutions is more than a business - it's a movement to empower communities through accessible vehicle ownership.</p>
+        </div>
+    </section>
+
+    <main class="container">
+        <!-- Mission Section -->
+        <section class="mission-section">
+            <div class="mission-content">
+                <h3>Our Mission: Empowering Financial Freedom</h3>
+                <p>At KA-GO, we believe that lack of credit shouldn't be a barrier to vehicle ownership and financial independence. We're committed to providing accessible rent-to-own solutions that help hardworking individuals build assets and create sustainable livelihoods.</p>
+                <p>Our vision extends beyond just providing bikes - we're building a community where every delivery driver has the opportunity to own their means of production and build wealth for themselves and their families.</p>
+
+                <div class="mission-stats">
+                    <div class="mission-stat">
+                        <div class="stat-number">500+</div>
+                        <div class="stat-label">Riders Empowered</div>
+                    </div>
+                    <div class="mission-stat">
+                        <div class="stat-number">98%</div>
+                        <div class="stat-label">Approval Rate</div>
+                    </div>
+                    <div class="mission-stat">
+                        <div class="stat-number">R15M+</div>
+                        <div class="stat-label">Assets Created</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Founders Section -->
+        <section class="founders-section">
+            <div class="section-header">
+                <h3>Meet Our Founders</h3>
+                <p>The visionaries behind KA-GO's mission to transform lives through accessible vehicle ownership</p>
+            </div>
+
+            <div class="founders-grid">
+                <!-- Andrew Lawry -->
+                <div class="founder-card">
+                    <div class="founder-image">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <h4>Andrew Lawry</h4>
+                    <div class="founder-title">Co-Founder & CEO</div>
+                    <p class="founder-bio">With over 15 years in business development and community empowerment initiatives, Andrew brings strategic vision and operational excellence to KA-GO. His passion for creating sustainable economic opportunities drives our mission forward.</p>
+                    <div class="founder-quote">
+                        "We're not just providing bikes - we're providing pathways to financial independence. Every rider who joins KA-GO becomes part of a community dedicated to mutual growth and success."
+                    </div>
+                </div>
+
+                <!-- Kurt Burgess -->
+                <div class="founder-card">
+                    <div class="founder-image">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <h4>Kurt Burgess</h4>
+                    <div class="founder-title">Co-Founder & CEO</div>
+                    <p class="founder-bio">Kurt's expertise in logistics and fleet management, combined with his deep understanding of the delivery industry, forms the backbone of KA-GO's operational model. He's committed to creating solutions that work for real people in real situations.</p>
+                    <div class="founder-quote">
+                        "Credit shouldn't determine opportunity. Our model proves that when you believe in people and provide the right tools, incredible things happen. We're building more than a company - we're building legacies."
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Values Section -->
+        <section class="values-section">
+            <div class="section-header">
+                <h3>Our Values</h3>
+                <p>The principles that guide everything we do at KA-GO</p>
+            </div>
+
+            <div class="values-grid">
+                <div class="value-card">
+                    <div class="value-icon">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h4>Accessibility</h4>
+                    <p>We remove barriers to vehicle ownership by eliminating credit checks and offering flexible payment plans tailored to riders' income cycles.</p>
+                </div>
+
+                <div class="value-card">
+                    <div class="value-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h4>Community Focus</h4>
+                    <p>We're deeply invested in the success of our riders and the communities we serve. Your growth is our growth.</p>
+                </div>
+
+                <div class="value-card">
+                    <div class="value-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h4>Transparency</h4>
+                    <p>No hidden fees, no surprise charges. We believe in clear, honest communication and fair business practices.</p>
+                </div>
+
+                <div class="value-card">
+                    <div class="value-icon">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <h4>Innovation</h4>
+                    <p>We continuously evolve our services and support systems to better serve our riders and adapt to changing market needs.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="cta-section">
+            <div class="cta-content">
+                <h3>Join Our Movement</h3>
+                <p>Ready to start your journey toward vehicle ownership and financial independence? Apply today and become part of the KA-GO community.</p>
+                <div class="cta-buttons">
+                    <a href="apply.html" class="cta">Apply for a Bike</a>
+                    <a href="services.html" class="cta cta-secondary">View Our Services</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h3>KA-GO Fleet Solutions</h3>
+                    <p>Rent-to-own delivery bikes for Gauteng</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h4>Quick Links</h4>
+                    <div class="footer-links">
+                        <a href="index.html">Home</a>
+                        <a href="about.html">About Us</a>
+                        <a href="services.html">Services</a>
+                        <a href="shop.html">Shop</a>
+                        <a href="apply.html">Apply Now</a>
+                    </div>
+                </div>
+                <div>
+                    <h4>Contact</h4>
+                    <div class="footer-links">
+                        <a href="https://wa.me/27793681305?text=Hi%20KA-GO">WhatsApp: +27 79 368 1305</a>
+                        <a href="mailto:kagofleetsolutions@gmail.com">kagofleetsolutions@gmail.com</a>
+                        <p>Johannesburg, Gauteng</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 KA-GO Fleet Solutions. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</div>
+</body>
+</html>
